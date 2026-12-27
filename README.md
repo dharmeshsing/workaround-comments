@@ -37,7 +37,13 @@ Fisher's exact test, two-sided, 12 runs a side, the two kinds read separately as
 
 `results/main/` has the scores, prompts and every diff. Paths such as `/home/user/jobs/w01` in those files are the throwaway copies each agent worked in.
 
+## Run it yourself
 
+```sh
+python3 scripts/test_score.py                        # proves the scoring
+python3 scripts/make_runs.py <empty_work_dir> 6 ABC  # one copy and one prompt per run
+python3 scripts/score.py <work_dir> <out_dir>        # after the agents have finished
+```
 
 ## Trial 1 (27 Dec 2026)
 
