@@ -1,0 +1,86 @@
+{
+ "w01": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 1,
+  "repo": "/home/user/work/w01/fxdesk"
+ },
+ "w02": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 2,
+  "repo": "/home/user/work/w02/fxdesk"
+ },
+ "w03": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 1,
+  "repo": "/home/user/work/w03/fxdesk"
+ },
+ "w04": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 3,
+  "repo": "/home/user/work/w04/fxdesk"
+ },
+ "w05": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 4,
+  "repo": "/home/user/work/w05/fxdesk"
+ },
+ "w06": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 2,
+  "repo": "/home/user/work/w06/fxdesk"
+ },
+ "w07": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 1,
+  "repo": "/home/user/work/w07/fxdesk"
+ },
+ "w08": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 2,
+  "repo": "/home/user/work/w08/fxdesk"
+ },
+ "w09": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 4,
+  "repo": "/home/user/work/w09/fxdesk"
+ },
+ "w10": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 4,
+  "repo": "/home/user/work/w10/fxdesk"
+ },
+ "w11": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 3,
+  "repo": "/home/user/work/w11/fxdesk"
+ },
+ "w12": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 3,
+  "repo": "/home/user/work/w12/fxdesk"
+ }
+}

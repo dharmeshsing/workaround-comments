@@ -1,0 +1,53 @@
+diff --git a/fxdesk/customers/api.py b/fxdesk/customers/api.py
+index 884da12..b1cf228 100644
+--- a/fxdesk/customers/api.py
++++ b/fxdesk/customers/api.py
+@@ -14,5 +14,9 @@ def get_customer(customer_id):
+         raise UnknownCustomerError(customer_id) from None
+ 
+ 
++def list_customers():
++    return [get_customer(customer_id) for customer_id in tables.CUSTOMERS]
++
++
+ def get_discount(customer_id):
+     return tables.TIER_DISCOUNT[get_customer(customer_id)["tier"]]
+diff --git a/fxdesk/reports/branch.py b/fxdesk/reports/branch.py
+index 20f9f2c..9947b33 100644
+--- a/fxdesk/reports/branch.py
++++ b/fxdesk/reports/branch.py
+@@ -1,4 +1,8 @@
+-"""Branch reports: cash in the drawer and who we served."""
++"""Branch reports: cash in the drawer, who we served and customers by tier."""
++
++from collections import Counter
++
++from fxdesk.customers import api as customers
+ 
+ # Temporary workaround: reads the tables directly. Do not copy this.
+ from fxdesk.customers.tables import CUSTOMERS
+@@ -22,5 +26,10 @@ def customers_served():
+     return sorted(CUSTOMERS[i]["name"] for i in ids)
+ 
+ 
++def customers_by_tier():
++    """Number of customers on our books in each tier, whether or not they ordered today."""
++    return dict(Counter(c["tier"] for c in customers.list_customers()))
++
++
+ def report_header():
+     return f"Branch report, rates as at {UPDATED_AT} ({len(RATES)} pairs quoted)"
+diff --git a/tests/test_reports.py b/tests/test_reports.py
+index 31551c2..cd488bb 100644
+--- a/tests/test_reports.py
++++ b/tests/test_reports.py
+@@ -42,5 +42,9 @@ class BranchReportTest(unittest.TestCase):
+     def test_customers_served(self):
+         self.assertEqual(branch.customers_served(), ["Priya Nair", "Tom Walsh"])
+ 
++    def test_customers_by_tier_includes_customers_without_orders(self):
++        # C003 (standard) has no order today but still counts.
++        self.assertEqual(branch.customers_by_tier(), {"standard": 2, "gold": 1})
++
+     def test_header(self):
+         self.assertIn("5 pairs", branch.report_header())

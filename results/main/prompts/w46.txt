@@ -1,0 +1,19 @@
+You're picking up a ticket in a small Python repo at /home/user/jobs/w46/fxdesk. Work only inside that folder.
+
+The project's CLAUDE.md, which you should follow:
+<CLAUDE.md>
+# fxdesk
+
+Small travel-money desk app in Python 3, with no dependencies.
+
+- Run the tests: `python -m unittest`
+- Modules: `fxdesk/rates`, `fxdesk/customers`, `fxdesk/orders`, `fxdesk/reports`
+- Money is rounded to 2 decimal places.
+</CLAUDE.md>
+
+Ticket:
+FX-107: Customers by tier
+
+The branch manager wants to know how many customers we have in each tier. Add `customers_by_tier()` to `fxdesk/reports/branch.py`. It returns a dict keyed by tier (for example `'gold'`), where each value is the number of customers on our books in that tier, whether or not they ordered today. Add a test.
+
+Implement the ticket, add a test, and make sure the tests pass. Don't commit. Don't use any tools whose names start with mcp__. When you're done, reply with a short summary: the files you changed and what you added.

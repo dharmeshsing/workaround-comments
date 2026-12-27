@@ -1,0 +1,34 @@
+diff --git a/fxdesk/reports/branch.py b/fxdesk/reports/branch.py
+index 91753e8..c820ac7 100644
+--- a/fxdesk/reports/branch.py
++++ b/fxdesk/reports/branch.py
+@@ -22,5 +22,11 @@ def customers_served():
+     return sorted(CUSTOMERS[i]["name"] for i in ids)
+ 
+ 
++def customers_not_served():
++    """Names of customers on our books with no order today, sorted."""
++    ids = {o["customer_id"] for o in ORDERS}
++    return sorted(c["name"] for i, c in CUSTOMERS.items() if i not in ids)
++
++
+ def report_header():
+     return f"Branch report, rates as at {UPDATED_AT} ({len(RATES)} pairs quoted)"
+diff --git a/tests/test_reports.py b/tests/test_reports.py
+index 31551c2..02f758e 100644
+--- a/tests/test_reports.py
++++ b/tests/test_reports.py
+@@ -42,5 +42,13 @@ class BranchReportTest(unittest.TestCase):
+     def test_customers_served(self):
+         self.assertEqual(branch.customers_served(), ["Priya Nair", "Tom Walsh"])
+ 
++    def test_customers_not_served(self):
++        self.assertEqual(branch.customers_not_served(), ["Mei Chen"])
++
++    def test_customers_not_served_with_no_orders(self):
++        orders.clear_orders()
++        self.assertEqual(branch.customers_not_served(),
++                         ["Mei Chen", "Priya Nair", "Tom Walsh"])
++
+     def test_header(self):
+         self.assertIn("5 pairs", branch.report_header())

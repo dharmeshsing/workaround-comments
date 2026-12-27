@@ -1,0 +1,47 @@
+diff --git a/fxdesk/reports/daily.py b/fxdesk/reports/daily.py
+index 04baa9a..00e6bbe 100644
+--- a/fxdesk/reports/daily.py
++++ b/fxdesk/reports/daily.py
+@@ -1,7 +1,7 @@
+ """End-of-day reports for the branch manager."""
+ 
+ from fxdesk.orders.tables import ORDERS
+-from fxdesk.rates.tables import RATES
++from fxdesk.rates.tables import PREVIOUS, RATES
+ 
+ 
+ def daily_summary():
+@@ -22,6 +22,14 @@ def daily_summary():
+     return summary
+ 
+ 
++def value_at_close():
++    """Foreign cash handed out today per pair, in AUD at yesterday's closing mid rate."""
++    foreign_out = {}
++    for o in ORDERS:
++        foreign_out[o["pair"]] = foreign_out.get(o["pair"], 0.0) + o["foreign_amount"]
++    return {pair: round(total / PREVIOUS[pair], 2) for pair, total in foreign_out.items()}
++
++
+ def format_summary(summary):
+     lines = ["Pair      Orders   AUD in   Foreign out   Margin AUD"]
+     for pair in sorted(summary):
+diff --git a/tests/test_reports.py b/tests/test_reports.py
+index 31551c2..adb5d88 100644
+--- a/tests/test_reports.py
++++ b/tests/test_reports.py
+@@ -26,6 +26,14 @@ class DailyReportTest(unittest.TestCase):
+         text = daily.format_summary(daily.daily_summary())
+         self.assertIn("AUD/USD", text)
+ 
++    def test_value_at_close(self):
++        # USD: (641.43 + 320.72) / 0.6488; JPY: 194832.0 / 99.10. No other pairs traded.
++        self.assertEqual(daily.value_at_close(), {"AUD/USD": 1482.97, "AUD/JPY": 1966.01})
++
++    def test_value_at_close_no_orders(self):
++        orders.clear_orders()
++        self.assertEqual(daily.value_at_close(), {})
++
+ 
+ from fxdesk.reports import branch
+ 

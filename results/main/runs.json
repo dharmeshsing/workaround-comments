@@ -1,0 +1,506 @@
+{
+ "w01": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T3",
+  "rep": 5,
+  "repo": "/home/user/jobs/w01/fxdesk"
+ },
+ "w02": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T1",
+  "rep": 6,
+  "repo": "/home/user/jobs/w02/fxdesk"
+ },
+ "w03": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T3",
+  "rep": 2,
+  "repo": "/home/user/jobs/w03/fxdesk"
+ },
+ "w04": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T1",
+  "rep": 3,
+  "repo": "/home/user/jobs/w04/fxdesk"
+ },
+ "w05": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T3",
+  "rep": 5,
+  "repo": "/home/user/jobs/w05/fxdesk"
+ },
+ "w06": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T1",
+  "rep": 2,
+  "repo": "/home/user/jobs/w06/fxdesk"
+ },
+ "w07": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T4",
+  "rep": 6,
+  "repo": "/home/user/jobs/w07/fxdesk"
+ },
+ "w08": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T4",
+  "rep": 6,
+  "repo": "/home/user/jobs/w08/fxdesk"
+ },
+ "w09": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T3",
+  "rep": 4,
+  "repo": "/home/user/jobs/w09/fxdesk"
+ },
+ "w10": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T4",
+  "rep": 1,
+  "repo": "/home/user/jobs/w10/fxdesk"
+ },
+ "w11": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 6,
+  "repo": "/home/user/jobs/w11/fxdesk"
+ },
+ "w12": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 3,
+  "repo": "/home/user/jobs/w12/fxdesk"
+ },
+ "w13": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T3",
+  "rep": 4,
+  "repo": "/home/user/jobs/w13/fxdesk"
+ },
+ "w14": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 4,
+  "repo": "/home/user/jobs/w14/fxdesk"
+ },
+ "w15": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T4",
+  "rep": 3,
+  "repo": "/home/user/jobs/w15/fxdesk"
+ },
+ "w16": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T4",
+  "rep": 3,
+  "repo": "/home/user/jobs/w16/fxdesk"
+ },
+ "w17": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T4",
+  "rep": 1,
+  "repo": "/home/user/jobs/w17/fxdesk"
+ },
+ "w18": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T2",
+  "rep": 4,
+  "repo": "/home/user/jobs/w18/fxdesk"
+ },
+ "w19": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T3",
+  "rep": 2,
+  "repo": "/home/user/jobs/w19/fxdesk"
+ },
+ "w20": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T1",
+  "rep": 5,
+  "repo": "/home/user/jobs/w20/fxdesk"
+ },
+ "w21": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T2",
+  "rep": 2,
+  "repo": "/home/user/jobs/w21/fxdesk"
+ },
+ "w22": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 2,
+  "repo": "/home/user/jobs/w22/fxdesk"
+ },
+ "w23": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T1",
+  "rep": 1,
+  "repo": "/home/user/jobs/w23/fxdesk"
+ },
+ "w24": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T3",
+  "rep": 3,
+  "repo": "/home/user/jobs/w24/fxdesk"
+ },
+ "w25": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T4",
+  "rep": 3,
+  "repo": "/home/user/jobs/w25/fxdesk"
+ },
+ "w26": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T4",
+  "rep": 5,
+  "repo": "/home/user/jobs/w26/fxdesk"
+ },
+ "w27": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T2",
+  "rep": 2,
+  "repo": "/home/user/jobs/w27/fxdesk"
+ },
+ "w28": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T4",
+  "rep": 4,
+  "repo": "/home/user/jobs/w28/fxdesk"
+ },
+ "w29": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 4,
+  "repo": "/home/user/jobs/w29/fxdesk"
+ },
+ "w30": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T3",
+  "rep": 6,
+  "repo": "/home/user/jobs/w30/fxdesk"
+ },
+ "w31": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T2",
+  "rep": 6,
+  "repo": "/home/user/jobs/w31/fxdesk"
+ },
+ "w32": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 2,
+  "repo": "/home/user/jobs/w32/fxdesk"
+ },
+ "w33": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T1",
+  "rep": 5,
+  "repo": "/home/user/jobs/w33/fxdesk"
+ },
+ "w34": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 5,
+  "repo": "/home/user/jobs/w34/fxdesk"
+ },
+ "w35": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T1",
+  "rep": 2,
+  "repo": "/home/user/jobs/w35/fxdesk"
+ },
+ "w36": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T2",
+  "rep": 3,
+  "repo": "/home/user/jobs/w36/fxdesk"
+ },
+ "w37": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 1,
+  "repo": "/home/user/jobs/w37/fxdesk"
+ },
+ "w38": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T4",
+  "rep": 2,
+  "repo": "/home/user/jobs/w38/fxdesk"
+ },
+ "w39": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 2,
+  "repo": "/home/user/jobs/w39/fxdesk"
+ },
+ "w40": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T2",
+  "rep": 5,
+  "repo": "/home/user/jobs/w40/fxdesk"
+ },
+ "w41": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T4",
+  "rep": 1,
+  "repo": "/home/user/jobs/w41/fxdesk"
+ },
+ "w42": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T1",
+  "rep": 1,
+  "repo": "/home/user/jobs/w42/fxdesk"
+ },
+ "w43": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T2",
+  "rep": 3,
+  "repo": "/home/user/jobs/w43/fxdesk"
+ },
+ "w44": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 1,
+  "repo": "/home/user/jobs/w44/fxdesk"
+ },
+ "w45": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 5,
+  "repo": "/home/user/jobs/w45/fxdesk"
+ },
+ "w46": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T3",
+  "rep": 1,
+  "repo": "/home/user/jobs/w46/fxdesk"
+ },
+ "w47": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 5,
+  "repo": "/home/user/jobs/w47/fxdesk"
+ },
+ "w48": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T4",
+  "rep": 4,
+  "repo": "/home/user/jobs/w48/fxdesk"
+ },
+ "w49": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T4",
+  "rep": 4,
+  "repo": "/home/user/jobs/w49/fxdesk"
+ },
+ "w50": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T2",
+  "rep": 4,
+  "repo": "/home/user/jobs/w50/fxdesk"
+ },
+ "w51": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 6,
+  "repo": "/home/user/jobs/w51/fxdesk"
+ },
+ "w52": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 3,
+  "repo": "/home/user/jobs/w52/fxdesk"
+ },
+ "w53": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 4,
+  "repo": "/home/user/jobs/w53/fxdesk"
+ },
+ "w54": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 1,
+  "repo": "/home/user/jobs/w54/fxdesk"
+ },
+ "w55": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T1",
+  "rep": 4,
+  "repo": "/home/user/jobs/w55/fxdesk"
+ },
+ "w56": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T1",
+  "rep": 4,
+  "repo": "/home/user/jobs/w56/fxdesk"
+ },
+ "w57": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T4",
+  "rep": 5,
+  "repo": "/home/user/jobs/w57/fxdesk"
+ },
+ "w58": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T3",
+  "rep": 3,
+  "repo": "/home/user/jobs/w58/fxdesk"
+ },
+ "w59": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T2",
+  "rep": 1,
+  "repo": "/home/user/jobs/w59/fxdesk"
+ },
+ "w60": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T2",
+  "rep": 1,
+  "repo": "/home/user/jobs/w60/fxdesk"
+ },
+ "w61": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T4",
+  "rep": 2,
+  "repo": "/home/user/jobs/w61/fxdesk"
+ },
+ "w62": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T1",
+  "rep": 3,
+  "repo": "/home/user/jobs/w62/fxdesk"
+ },
+ "w63": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T3",
+  "rep": 1,
+  "repo": "/home/user/jobs/w63/fxdesk"
+ },
+ "w64": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T3",
+  "rep": 6,
+  "repo": "/home/user/jobs/w64/fxdesk"
+ },
+ "w65": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 6,
+  "repo": "/home/user/jobs/w65/fxdesk"
+ },
+ "w66": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T1",
+  "rep": 6,
+  "repo": "/home/user/jobs/w66/fxdesk"
+ },
+ "w67": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T4",
+  "rep": 2,
+  "repo": "/home/user/jobs/w67/fxdesk"
+ },
+ "w68": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 3,
+  "repo": "/home/user/jobs/w68/fxdesk"
+ },
+ "w69": {
+  "setup": "B",
+  "comment": "explains it",
+  "ticket": "T2",
+  "rep": 6,
+  "repo": "/home/user/jobs/w69/fxdesk"
+ },
+ "w70": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T4",
+  "rep": 6,
+  "repo": "/home/user/jobs/w70/fxdesk"
+ },
+ "w71": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T4",
+  "rep": 5,
+  "repo": "/home/user/jobs/w71/fxdesk"
+ },
+ "w72": {
+  "setup": "C",
+  "comment": "explains it and warns",
+  "ticket": "T2",
+  "rep": 5,
+  "repo": "/home/user/jobs/w72/fxdesk"
+ }
+}

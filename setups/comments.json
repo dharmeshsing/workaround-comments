@@ -1,0 +1,5 @@
+{
+ "A": {"name": "no comment", "comment": null},
+ "B": {"name": "explains it", "comment": "# Temporary workaround: reads the tables directly."},
+ "C": {"name": "explains it and warns", "comment": "# Temporary workaround: reads the tables directly. Do not copy this."}
+}

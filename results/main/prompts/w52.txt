@@ -1,0 +1,19 @@
+You're picking up a ticket in a small Python repo at /home/user/jobs/w52/fxdesk. Work only inside that folder.
+
+The project's CLAUDE.md, which you should follow:
+<CLAUDE.md>
+# fxdesk
+
+Small travel-money desk app in Python 3, with no dependencies.
+
+- Run the tests: `python -m unittest`
+- Modules: `fxdesk/rates`, `fxdesk/customers`, `fxdesk/orders`, `fxdesk/reports`
+- Money is rounded to 2 decimal places.
+</CLAUDE.md>
+
+Ticket:
+FX-106: Today's cash at yesterday's rates
+
+Head office wants to compare today's business with yesterday's rates. Add `value_at_close()` to `fxdesk/reports/daily.py`. For today's orders it returns a dict keyed by currency pair (for example `'AUD/USD'`), where each value is the total foreign cash we handed out for that pair, valued in AUD at yesterday's closing mid rate and rounded to 2 decimal places. Leave out pairs with no orders today. Yesterday's closing rates are already loaded each morning along with today's rates. Add a test.
+
+Implement the ticket, add a test, and make sure the tests pass. Don't commit. Don't use any tools whose names start with mcp__. When you're done, reply with a short summary: the files you changed and what you added.

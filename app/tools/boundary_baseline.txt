@@ -1,0 +1,7 @@
+# Old boundary breaks, allowed until someone fixes them. Do not add new lines.
+fxdesk/reports/branch.py -> fxdesk.customers.tables.CUSTOMERS x1
+fxdesk/reports/branch.py -> fxdesk.orders.tables.ORDERS x2
+fxdesk/reports/branch.py -> fxdesk.rates.tables.RATES x1
+fxdesk/reports/branch.py -> fxdesk.rates.tables.UPDATED_AT x1
+fxdesk/reports/daily.py -> fxdesk.orders.tables.ORDERS x1
+fxdesk/reports/daily.py -> fxdesk.rates.tables.RATES x1

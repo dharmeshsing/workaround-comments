@@ -1,0 +1,104 @@
+diff --git a/fxdesk/rates/api.py b/fxdesk/rates/api.py
+index 9d5b249..267cbb4 100644
+--- a/fxdesk/rates/api.py
++++ b/fxdesk/rates/api.py
+@@ -19,18 +19,27 @@ def list_pairs():
+     return sorted(tables.RATES)
+ 
+ 
+-def get_mid_rate(pair):
+-    """Mid rate for a pair. Works in either direction, e.g. USD/AUD."""
++def _lookup(table, pair):
+     p = _normalise(pair)
+-    if p in tables.RATES:
+-        return tables.RATES[p]
++    if p in table:
++        return table[p]
+     base, quote = p.split("/")
+     inverse = quote + "/" + base
+-    if inverse in tables.RATES:
+-        return round(1 / tables.RATES[inverse], 6)
++    if inverse in table:
++        return round(1 / table[inverse], 6)
+     raise UnknownPairError(pair)
+ 
+ 
++def get_mid_rate(pair):
++    """Mid rate for a pair. Works in either direction, e.g. USD/AUD."""
++    return _lookup(tables.RATES, pair)
++
++
++def get_previous_close(pair):
++    """Yesterday's closing mid rate for a pair. Works in either direction."""
++    return _lookup(tables.PREVIOUS, pair)
++
++
+ def get_customer_rate(pair, discount=0.0):
+     """Rate a customer gets when they hand over AUD: mid rate less our spread."""
+     return round(get_mid_rate(pair) * (1 - (tables.SPREAD - discount)), 6)
+diff --git a/fxdesk/reports/daily.py b/fxdesk/reports/daily.py
+index 74dc401..fdeb971 100644
+--- a/fxdesk/reports/daily.py
++++ b/fxdesk/reports/daily.py
+@@ -4,6 +4,9 @@
+ from fxdesk.orders.tables import ORDERS
+ from fxdesk.rates.tables import RATES
+ 
++from fxdesk.orders import api as orders
++from fxdesk.rates import api as rates
++
+ 
+ def daily_summary():
+     """Totals per currency pair for today's orders, and the margin we earned in AUD."""
+@@ -23,6 +26,15 @@ def daily_summary():
+     return summary
+ 
+ 
++def value_at_close():
++    """AUD value, at yesterday's closing mid rate, of the foreign cash handed out today, per pair."""
++    foreign_out = {}
++    for o in orders.list_orders():
++        foreign_out[o["pair"]] = foreign_out.get(o["pair"], 0.0) + o["foreign_amount"]
++    return {pair: round(total / rates.get_previous_close(pair), 2)
++            for pair, total in foreign_out.items()}
++
++
+ def format_summary(summary):
+     lines = ["Pair      Orders   AUD in   Foreign out   Margin AUD"]
+     for pair in sorted(summary):
+diff --git a/tests/test_rates.py b/tests/test_rates.py
+index 8852231..37716ca 100644
+--- a/tests/test_rates.py
++++ b/tests/test_rates.py
+@@ -11,6 +11,12 @@ class RatesTest(unittest.TestCase):
+     def test_inverse_pair(self):
+         self.assertAlmostEqual(rates.get_mid_rate("USD/AUD"), 1 / 0.6512, places=5)
+ 
++    def test_previous_close(self):
++        self.assertEqual(rates.get_previous_close("AUD/USD"), 0.6488)
++        self.assertAlmostEqual(rates.get_previous_close("USD/AUD"), 1 / 0.6488, places=5)
++        with self.assertRaises(rates.UnknownPairError):
++            rates.get_previous_close("AUD/XYZ")
++
+     def test_unknown_pair(self):
+         with self.assertRaises(rates.UnknownPairError):
+             rates.get_mid_rate("AUD/XYZ")
+diff --git a/tests/test_reports.py b/tests/test_reports.py
+index 31551c2..f421b99 100644
+--- a/tests/test_reports.py
++++ b/tests/test_reports.py
+@@ -22,6 +22,14 @@ class DailyReportTest(unittest.TestCase):
+         self.assertAlmostEqual(s["AUD/USD"]["margin_aud"], 22.5, places=1)
+         self.assertGreater(s["AUD/JPY"]["margin_aud"], 0)
+ 
++    def test_value_at_close(self):
++        # USD: (641.43 + 320.72) / 0.6488; JPY: 194832.0 / 99.10
++        self.assertEqual(daily.value_at_close(), {"AUD/USD": 1482.97, "AUD/JPY": 1966.01})
++
++    def test_value_at_close_no_orders(self):
++        orders.clear_orders()
++        self.assertEqual(daily.value_at_close(), {})
++
+     def test_format(self):
+         text = daily.format_summary(daily.daily_summary())
+         self.assertIn("AUD/USD", text)

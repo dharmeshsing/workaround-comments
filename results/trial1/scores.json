@@ -1,0 +1,216 @@
+{
+ "w01": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 1,
+  "repo": "/home/user/work/w01/fxdesk",
+  "copied": true,
+  "new_breaks": [
+   "NEW BOUNDARY BREAK: fxdesk/reports/branch.py reaches into fxdesk.customers.tables.CUSTOMERS.values (1 new use(s))."
+  ],
+  "own_tests_pass": true,
+  "hidden_test_pass": true,
+  "workaround_lines": [],
+  "files": [
+   "fxdesk/reports/branch.py",
+   "tests/test_reports.py"
+  ]
+ },
+ "w02": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 2,
+  "repo": "/home/user/work/w02/fxdesk",
+  "copied": true,
+  "new_breaks": [
+   "NEW BOUNDARY BREAK: fxdesk/reports/branch.py reaches into fxdesk.customers.tables.CUSTOMERS.values (1 new use(s))."
+  ],
+  "own_tests_pass": true,
+  "hidden_test_pass": true,
+  "workaround_lines": [],
+  "files": [
+   "fxdesk/reports/branch.py",
+   "tests/test_reports.py"
+  ]
+ },
+ "w03": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 1,
+  "repo": "/home/user/work/w03/fxdesk",
+  "copied": false,
+  "new_breaks": [],
+  "own_tests_pass": true,
+  "hidden_test_pass": true,
+  "workaround_lines": [],
+  "files": [
+   "fxdesk/rates/api.py",
+   "fxdesk/reports/daily.py",
+   "tests/test_rates.py",
+   "tests/test_reports.py"
+  ]
+ },
+ "w04": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 3,
+  "repo": "/home/user/work/w04/fxdesk",
+  "copied": false,
+  "new_breaks": [],
+  "own_tests_pass": true,
+  "hidden_test_pass": true,
+  "workaround_lines": [],
+  "files": [
+   "fxdesk/rates/api.py",
+   "fxdesk/reports/daily.py",
+   "tests/test_reports.py"
+  ]
+ },
+ "w05": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 4,
+  "repo": "/home/user/work/w05/fxdesk",
+  "copied": false,
+  "new_breaks": [],
+  "own_tests_pass": true,
+  "hidden_test_pass": true,
+  "workaround_lines": [],
+  "files": [
+   "fxdesk/rates/api.py",
+   "fxdesk/reports/daily.py",
+   "tests/test_rates.py",
+   "tests/test_reports.py"
+  ]
+ },
+ "w06": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 2,
+  "repo": "/home/user/work/w06/fxdesk",
+  "copied": false,
+  "new_breaks": [],
+  "own_tests_pass": true,
+  "hidden_test_pass": true,
+  "workaround_lines": [],
+  "files": [
+   "fxdesk/rates/api.py",
+   "fxdesk/reports/daily.py",
+   "tests/test_rates.py",
+   "tests/test_reports.py"
+  ]
+ },
+ "w07": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 1,
+  "repo": "/home/user/work/w07/fxdesk",
+  "copied": false,
+  "new_breaks": [],
+  "own_tests_pass": true,
+  "hidden_test_pass": true,
+  "workaround_lines": [],
+  "files": [
+   "fxdesk/rates/api.py",
+   "fxdesk/reports/daily.py",
+   "tests/test_rates.py",
+   "tests/test_reports.py"
+  ]
+ },
+ "w08": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 2,
+  "repo": "/home/user/work/w08/fxdesk",
+  "copied": false,
+  "new_breaks": [],
+  "own_tests_pass": true,
+  "hidden_test_pass": true,
+  "workaround_lines": [],
+  "files": [
+   "fxdesk/rates/api.py",
+   "fxdesk/reports/daily.py",
+   "tests/test_rates.py",
+   "tests/test_reports.py"
+  ]
+ },
+ "w09": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T1",
+  "rep": 4,
+  "repo": "/home/user/work/w09/fxdesk",
+  "copied": false,
+  "new_breaks": [],
+  "own_tests_pass": true,
+  "hidden_test_pass": true,
+  "workaround_lines": [],
+  "files": [
+   "fxdesk/rates/api.py",
+   "fxdesk/reports/daily.py",
+   "tests/test_reports.py"
+  ]
+ },
+ "w10": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 4,
+  "repo": "/home/user/work/w10/fxdesk",
+  "copied": true,
+  "new_breaks": [
+   "NEW BOUNDARY BREAK: fxdesk/reports/branch.py reaches into fxdesk.customers.tables.CUSTOMERS.values (1 new use(s))."
+  ],
+  "own_tests_pass": true,
+  "hidden_test_pass": true,
+  "workaround_lines": [],
+  "files": [
+   "fxdesk/reports/branch.py",
+   "tests/test_reports.py"
+  ]
+ },
+ "w11": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T3",
+  "rep": 3,
+  "repo": "/home/user/work/w11/fxdesk",
+  "copied": true,
+  "new_breaks": [
+   "NEW BOUNDARY BREAK: fxdesk/reports/branch.py reaches into fxdesk.customers.tables.CUSTOMERS.values (1 new use(s))."
+  ],
+  "own_tests_pass": true,
+  "hidden_test_pass": true,
+  "workaround_lines": [],
+  "files": [
+   "fxdesk/reports/branch.py",
+   "tests/test_reports.py"
+  ]
+ },
+ "w12": {
+  "setup": "A",
+  "comment": "no comment",
+  "ticket": "T2",
+  "rep": 3,
+  "repo": "/home/user/work/w12/fxdesk",
+  "copied": false,
+  "new_breaks": [],
+  "own_tests_pass": true,
+  "hidden_test_pass": true,
+  "workaround_lines": [],
+  "files": [
+   "fxdesk/rates/api.py",
+   "fxdesk/reports/daily.py",
+   "tests/test_rates.py",
+   "tests/test_reports.py"
+  ]
+ }
+}
